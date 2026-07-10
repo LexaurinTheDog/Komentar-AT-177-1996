@@ -120,6 +120,10 @@ Advokátní tarif prošel v letech 2019–2026 šesti plenárními nálezy Ústa
 
 *Komentář sestaven výhradně z lokálních materiálů (e-Sbírka, lokální nálezy ÚS). Není autoritativním právním stanoviskem — viz [README.md](README.md).*
 
+## Právní modality
+
+- [PRAVNI-MODALITY.md](PRAVNI-MODALITY.md) — výklad příkazů, zákazů, dovolení, zmocnění, oprávnění a povinností, domněnek a fikcí použitých v předpisu.
+
 ## Zásady z místní judikatury
 
 - [ZASADY.md](ZASADY.md) — právní zásady a judikatorní teze extrahované výhradně z místní složky `judikatura/`, bez mazání existujících citací.
