@@ -118,6 +118,58 @@ Výše mimosmluvní odměny je vždy součinem sazby (§ 7) a počtu úkonů (§
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=76c99ae8a13a197d649f generator=2026-07-17.4 source_sha256=5cda6048f8bcac23ccc8d11c504b8c42bd5fba9d692a621764d3494c17b83449 -->
+#### Revizní doplnění k § 6 — Výše mimosmluvní odměny
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 15. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1996/177-1996 Vyhláška Ministerstva spravedlnosti o odměnách advokátů a náhradách advokátů za poskytování právních služeb (advokátní tarif).md`; identifikátor verze: `SB-1996-00177_2026-01-15`; SHA-256: `5cda6048f8bcac23ccc8d11c504b8c42bd5fba9d692a621764d3494c17b83449`.
+
+##### Znění ustanovení
+
+> (1) Výše mimosmluvní odměny se stanoví podle sazby mimosmluvní odměny za jeden úkon právní služby a podle počtu úkonů právní služby, které advokát ve věci vykonal.
+>
+> (2) Za správu majetku náleží odměna ve výši 10 % ročního příjmu ze spravovaného majetku, nejméně 10 000 Kč ročně.
+>
+> (3) Činí-li advokát prohlášení o pravosti podpisu1a), náleží mu odměna 70 Kč za každé vyhotovení prohlášení o pravosti podpisu jedné osoby na jedné listině.
+>
+> (4) Za provedení autorizované konverze dokumentu činí odměna 70 Kč za každou započatou stranu konvertovaného dokumentu.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=76c99ae8a13a197d649f -->
+
 ### § 7 — Sazba mimosmluvní odměny
 
 > **§ 7**
@@ -317,6 +369,53 @@ Sazba za úkon je u pásem 1–4 pevná a u pásem 5–7 degresivně klouzavá; 
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=339d90e4618360186b00 generator=2026-07-17.4 source_sha256=5cda6048f8bcac23ccc8d11c504b8c42bd5fba9d692a621764d3494c17b83449 -->
+#### Revizní doplnění k § 7 — Sazba mimosmluvní odměny
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 15. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1996/177-1996 Vyhláška Ministerstva spravedlnosti o odměnách advokátů a náhradách advokátů za poskytování právních služeb (advokátní tarif).md`; identifikátor verze: `SB-1996-00177_2026-01-15`; SHA-256: `5cda6048f8bcac23ccc8d11c504b8c42bd5fba9d692a621764d3494c17b83449`.
+
+##### Znění ustanovení
+
+> Sazba mimosmluvní odměny za jeden úkon právní služby činí z tarifní hodnoty
+> 1.do 500 Kč300 Kč,2.přes 500 Kč do 1 000 Kč500 Kč,3.přes 1 000 Kč do 5 000 Kč1 000 Kč,4.přes 5 000 Kč do 10 000 Kč1 500 Kč,5.přes 10 000 Kč do 200 000 Kč1 500 Kč a 40 Kč za každých započatých 1 000 Kč, o které hodnota převyšuje 10 000 Kč,6.přes 200 000 Kč do 10 000 000 Kč9 100 Kč a 40 Kč za každých započatých 10 000 Kč, o které hodnota převyšuje 200 000 Kč,7. přes 10 000 000 Kč48 300 Kč a 40 Kč za každých započatých 100 000 Kč, o které hodnota převyšuje 10 000 000 Kč.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=339d90e4618360186b00 -->
+
 ### § 8 — Tarifní hodnota (obecná)
 
 > **§ 8**
@@ -464,6 +563,64 @@ Tarifní hodnota se obecně rovná výši peněžitého plnění nebo ceně věc
 **Typicky rozhodné důkazy / podklady:** žalobní petit (rozlišení jistiny/příslušenství), ocenění věci k době úkonu (znalecký posudek, tržní doklad), u SJM/dědictví soupis a ocenění majetku.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=4339ceb5555e6f68556c generator=2026-07-17.4 source_sha256=5cda6048f8bcac23ccc8d11c504b8c42bd5fba9d692a621764d3494c17b83449 -->
+#### Revizní doplnění k § 8
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 15. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1996/177-1996 Vyhláška Ministerstva spravedlnosti o odměnách advokátů a náhradách advokátů za poskytování právních služeb (advokátní tarif).md`; identifikátor verze: `SB-1996-00177_2026-01-15`; SHA-256: `5cda6048f8bcac23ccc8d11c504b8c42bd5fba9d692a621764d3494c17b83449`.
+
+##### Znění ustanovení
+
+> (1) Není-li stanoveno jinak, považuje se za tarifní hodnotu výše peněžitého plnění nebo cena věci anebo práva v době započetí úkonu právní služby, jichž se právní služba týká; za cenu práva se považuje jak hodnota pohledávky, tak i dluhu. Při určení tarifní hodnoty se nepřihlíží k příslušenství, ledaže by bylo požadováno jako samostatný nárok.
+>
+> (2) Je-li předmětem právní služby opětující se plnění, stanoví se tarifní hodnota součtem hodnot těchto plnění; jde-li však o plnění na dobu delší než pět let nebo na dobu neurčitou, stanoví se jen pětinásobkem hodnoty ročního plnění.
+>
+> (3) Je-li zákonem stanoveno spojení dvou nebo více věcí ke společnému projednání, považuje se za tarifní hodnotu hodnota věci, která je nejvyšší.
+>
+> (4) Při výkonu rozhodnutí nebo exekuci (dále jen „výkon rozhodnutí“) pro opětující se plnění je pro stanovení tarifní hodnoty rozhodná jen hodnota splátek, které jsou v době nařízení výkonu rozhodnutí již splatné.
+>
+> (5) Ve věcech zrušení a vypořádání podílového spoluvlastnictví se vychází z ceny celé věci po odečtení ceny podílu klienta, směřuje-li návrh na přikázání věci klientovi nebo v případě návrhu na prodej věci. Směřuje-li návrh na přikázání věci ostatním spoluvlastníkům, vychází se z ceny celé věci po odečtení ceny podílu ostatních spoluvlastníků. V případě návrhu na reálné rozdělení věci se vychází z ceny celé věci.
+>
+> (6) Ve věcech vypořádání společného jmění manželů se vychází z poloviny hodnoty všech jednotlivých věcí, pohledávek a dluhů, které strany učinily předmětem vypořádání.
+>
+> (7) V dědických věcech se za tarifní hodnotu považuje obvyklá cena zůstavitelova majetku odpovídající výši dědického podílu klienta.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=4339ceb5555e6f68556c -->
 
 ### § 9 — Fikce tarifní hodnoty (věci penězi neocenitelné)
 
@@ -743,6 +900,80 @@ Fikce § 9 jsou pevné zákonné paušály odstupňované podle typizované nár
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=ffd64c1552fd5bfbf940 generator=2026-07-17.4 source_sha256=5cda6048f8bcac23ccc8d11c504b8c42bd5fba9d692a621764d3494c17b83449 -->
+#### Revizní doplnění k § 9
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 15. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1996/177-1996 Vyhláška Ministerstva spravedlnosti o odměnách advokátů a náhradách advokátů za poskytování právních služeb (advokátní tarif).md`; identifikátor verze: `SB-1996-00177_2026-01-15`; SHA-256: `5cda6048f8bcac23ccc8d11c504b8c42bd5fba9d692a621764d3494c17b83449`.
+
+##### Znění ustanovení
+
+> (1) Nelze-li hodnotu věci nebo práva vyjádřit v penězích nebo lze-li ji zjistit jen s nepoměrnými obtížemi a není-li dále stanoveno jinak, považuje se za tarifní hodnotu částka 30 000 Kč.
+>
+> (2) Ve věcech péče soudu o nezletilé, osvojení, podpůrných opatření, svéprávnosti, nezvěstnosti a smrti, přivolení k zásahu do integrity, přípustnosti převzetí nebo držení ve zdravotním ústavu, ve věcech opatrovnických a ve věcech výživného zletilých dětí se považuje za tarifní hodnotu částka 10 000 Kč.
+>
+> (3) Částka 65 000 Kč se považuje za tarifní hodnotu ve věcech:
+>
+> - a) určení, zda tu je právní vztah nebo právo, určení neplatnosti právního jednání, jde-li o určení práva k věci penězi neocenitelné nebo jde-li o určení neplatnosti právního jednání, jehož předmětem je věc nebo plnění penězi neocenitelné,
+>
+> - b) žalob na projev vůle směřující ke vzniku, změně nebo zániku právního jednání, jehož předmět je penězi neocenitelný,
+>
+> - c) zřízení nebo zrušení věcného břemene nebo práva stavby a dalších práv a povinností z věcných břemen nebo práva stavby,
+>
+> - d) osobnostních práv, ve věcech ochrany proti uveřejňování informací, které jsou zneužitím svobody projevu, slova a tisku podle právních předpisů o hromadných informačních prostředcích, a ve věcech vyplývajících z uplatňování práv a povinností podle právních předpisů [[o ochraně osobních údajů|o ochraně osobních údajů]] nebo podle právních předpisů o ochraně průmyslového a jiného duševního vlastnictví, bez návrhu na náhradu nemajetkové újmy, nebo
+>
+> - e) nájmů nebytových prostor, staveb a pozemků, nejde-li o peněžité plnění,
+>
+> - f) vyplývajících z uplatňování práv a povinností podle právních předpisů o ochraně proti nekalé soutěži, bez návrhu na přiměřené zadostiučinění.
+>
+> (4) Částka 113 000 Kč se považuje za tarifní hodnotu ve věcech
+>
+> - a) určení, zda tu je právní vztah nebo právo, určení neplatnosti právního jednání, jde-li o určení práva k věci penězi neocenitelné nebo jde-li o určení neplatnosti právního jednání, jehož předmětem je věc nebo plnění penězi neocenitelné, jde-li o obchodní závod, nemovitou věc, nebo právo z průmyslového nebo jiného duševního vlastnictví,
+>
+> - b) rozhodovaných v řízení v otázkách svěřenských fondů, obchodních společností, družstev a jiných právnických osob, a dále ve věcech rozhodovaných v insolvenčním nebo obdobném řízení.
+>
+> (5) Částka 88 000 Kč se považuje za tarifní hodnotu ve věcech žalob, kasačních stížností a dalších právních věcí projednávaných podle soudního řádu správního, s výjimkou věcí podle § 10b odst. 5, a dále ve věcech projednávaných podle části páté občanského soudního řádu.
+>
+> (6) Částka 128 000 Kč se považuje za tarifní hodnotu ve věcech ústavních stížností, s výjimkou věcí podle odstavce 2. Jde-li však o opatrovnickou věc, péči soudu o nezletilé nebo osvojení, považuje se za tarifní hodnotu ve věcech ústavních stížností částka 30 000 Kč.
+>
+> (7) Při výkonu funkce ustanoveného opatrovníka ve věcech zrušení a likvidace právnické osoby se považuje za tarifní hodnotu částka 5 000 Kč.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 10b
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=ffd64c1552fd5bfbf940 -->
+
 ### § 9a — Zvláštní tarifní hodnota s limitem 500 000 Kč
 
 > **§ 9a**
@@ -870,6 +1101,68 @@ Sazba za úkon při tarifní hodnotě 3 000 000 Kč:
 **Typicky rozhodné důkazy / podklady:** žaloba s petitem (titul a výše náhrady újmy/zadostiučinění), doklad o (ne)podnikatelské povaze stran a o souvislosti s podnikatelskou činností, u odpovědnosti státu pravomocné rozhodnutí o výši přiznané náhrady.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=d3f53940e8a230d92fab generator=2026-07-17.4 source_sha256=5cda6048f8bcac23ccc8d11c504b8c42bd5fba9d692a621764d3494c17b83449 -->
+#### Revizní doplnění k § 9a
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 15. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1996/177-1996 Vyhláška Ministerstva spravedlnosti o odměnách advokátů a náhradách advokátů za poskytování právních služeb (advokátní tarif).md`; identifikátor verze: `SB-1996-00177_2026-01-15`; SHA-256: `5cda6048f8bcac23ccc8d11c504b8c42bd5fba9d692a621764d3494c17b83449`.
+
+##### Znění ustanovení
+
+> (1) Výše peněžitého plnění nebo cena věci anebo práva, nejvýše však částka 500 000 Kč, se považuje za tarifní hodnotu ve věcech
+>
+> - a) osobnostních práv, ochrany proti uveřejňování informací, které jsou zneužitím svobody projevu, slova a tisku podle právních předpisů o hromadných informačních prostředcích, a ve věcech vyplývajících z uplatňování práv a povinností podle právních předpisů o ochraně osobních údajů, s návrhem na náhradu nemajetkové újmy,
+>
+> - b) vyplývajících z uplatňování práv a povinností podle právních předpisů o ochraně průmyslového a jiného duševního vlastnictví s návrhem na náhradu nemajetkové újmy, s výjimkou věcí podle odstavce 3,
+>
+> - c) podle právních předpisů o ochraně proti nekalé soutěži s návrhem na přiměřené zadostiučinění, s výjimkou věcí podle odstavce 3,
+>
+> - d) určení, zda tu je právní vztah nebo právo, určení neplatnosti právního jednání, jde-li o obchodní závod, nemovitou věc, nebo právo z průmyslového nebo jiného duševního vlastnictví, lze-li hodnotu věci nebo práva vyjádřit v penězích.
+>
+> (2) Ve věcech vyplývajících z uplatňování práv a povinností podle právních předpisů [[o odpovědnosti za škodu způsobenou při výkonu veřejné moci rozhodnutím nebo nesprávným úředním postupem|o odpovědnosti za škodu způsobenou při výkonu veřejné moci rozhodnutím nebo nesprávným úředním postupem]], s návrhem na poskytnutí přiměřeného zadostiučinění za vzniklou nemajetkovou újmu, se za tarifní hodnotu považuje
+>
+> - a) výše přiznané náhrady, nejvýše však částka 500 000 Kč, byla-li přiznána náhrada nemajetkové újmy v penězích,
+>
+> - b) částka 30 000 Kč v ostatních případech.
+>
+> (3) Ve věcech vyplývajících z uplatňování práv a povinností podle právních předpisů o ochraně průmyslového a jiného duševního vlastnictví s návrhem na náhradu nemajetkové újmy a podle právních předpisů o ochraně proti nekalé soutěži s návrhem na přiměřené zadostiučinění, jde-li o věci týkající se vztahů mezi podnikateli vyplývajících z podnikatelské činnosti, se považuje za tarifní hodnotu výše peněžitého plnění nebo cena věci anebo práva.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=d3f53940e8a230d92fab -->
 
 ## Souhrnný přehled fiktivních tarifních hodnot dle § 9 a § 9a
 

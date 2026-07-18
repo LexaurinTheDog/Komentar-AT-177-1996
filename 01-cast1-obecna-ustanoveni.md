@@ -114,6 +114,56 @@ Ve vztahu ke klientovi platí, co je sjednáno (smluvní odměna); jakmile jde o
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=28ea96a4a7b757bb9d68 generator=2026-07-17.4 source_sha256=5cda6048f8bcac23ccc8d11c504b8c42bd5fba9d692a621764d3494c17b83449 -->
+#### Revizní doplnění k § 1
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 15. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1996/177-1996 Vyhláška Ministerstva spravedlnosti o odměnách advokátů a náhradách advokátů za poskytování právních služeb (advokátní tarif).md`; identifikátor verze: `SB-1996-00177_2026-01-15`; SHA-256: `5cda6048f8bcac23ccc8d11c504b8c42bd5fba9d692a621764d3494c17b83449`.
+
+##### Znění ustanovení
+
+> (1) Odměna advokáta za poskytování právních služeb (dále jen „odměna advokáta“) se řídí jeho smlouvou s klientem (dále jen „smluvní odměna“); není-li odměna advokáta takto určena, řídí se ustanoveními této vyhlášky o mimosmluvní odměně.
+>
+> (2) Při stanovení nákladů řízení, jejichž náhrada se klientovi přiznává rozhodnutím soudu nebo jiného orgánu, se výše odměny advokáta určí podle ustanovení o mimosmluvní odměně, nestanoví-li tato vyhláška jinak; § 12 odst. 2 se neužije. Na to je advokát povinen upozornit klienta, jedná-li s ním o smluvní odměně.
+>
+> (3) Výše odměny advokáta ustanoveného soudem se určí podle ustanovení o mimosmluvní odměně; § 12 odst. 2 se přitom neužije.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 12
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=28ea96a4a7b757bb9d68 -->
+
 ### § 2 — Náhrada hotových výdajů a náhrada za promeškaný čas
 
 > **§ 2**
@@ -189,3 +239,50 @@ Advokát má vedle odměny dva samostatné, k odměně přičítané nároky —
 ---
 
 *Křížové odkazy: viz [INDEX.md](INDEX.md) · mimosmluvní odměna a tarifní hodnota → [03-cast2-mimosmluvni-vyse-sazba-tarifni-hodnota.md](03-cast2-mimosmluvni-vyse-sazba-tarifni-hodnota.md) · úkony, zvýšení a snížení → [05-cast2-ukony-zvyseni-snizeni.md](05-cast2-ukony-zvyseni-snizeni.md) · náhrady, DPH, závěrečná ustanovení → [06-cast3-6-nahrady-dph-naklady-zaver.md](06-cast3-6-nahrady-dph-naklady-zaver.md)*
+
+<!-- LEGAL-REVISION:BEGIN id=d5fc3ade0167f4343a65 generator=2026-07-17.4 source_sha256=5cda6048f8bcac23ccc8d11c504b8c42bd5fba9d692a621764d3494c17b83449 -->
+#### Revizní doplnění k § 2
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 15. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1996/177-1996 Vyhláška Ministerstva spravedlnosti o odměnách advokátů a náhradách advokátů za poskytování právních služeb (advokátní tarif).md`; identifikátor verze: `SB-1996-00177_2026-01-15`; SHA-256: `5cda6048f8bcac23ccc8d11c504b8c42bd5fba9d692a621764d3494c17b83449`.
+
+##### Znění ustanovení
+
+> (1) Advokát má vedle nároku na odměnu advokáta též nárok na náhradu hotových výdajů a na náhradu za promeškaný čas za podmínek a ve výši stanovené touto vyhláškou.
+>
+> (2) Jiné náklady advokáta, zejména náklady na běžné administrativní práce, jsou zahrnuty v odměně advokáta.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=d5fc3ade0167f4343a65 -->

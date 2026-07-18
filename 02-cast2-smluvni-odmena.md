@@ -91,6 +91,54 @@ Smluvní odměnu lze sjednat i ústně a i jen jako způsob výpočtu, avšak be
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=258ee2a46fcaafd21e12 generator=2026-07-17.4 source_sha256=5cda6048f8bcac23ccc8d11c504b8c42bd5fba9d692a621764d3494c17b83449 -->
+#### Revizní doplnění k § 3
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 15. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1996/177-1996 Vyhláška Ministerstva spravedlnosti o odměnách advokátů a náhradách advokátů za poskytování právních služeb (advokátní tarif).md`; identifikátor verze: `SB-1996-00177_2026-01-15`; SHA-256: `5cda6048f8bcac23ccc8d11c504b8c42bd5fba9d692a621764d3494c17b83449`.
+
+##### Znění ustanovení
+
+> (1) Smluvní odměna je ujednáním mezi advokátem a klientem o částce, za niž bude právní služba poskytnuta, anebo o způsobu jejího určení.
+>
+> (2) Ujednání o smluvní odměně je buď součástí smlouvy, na jejímž základě se právní služba poskytuje, nebo je sjednáno samostatně.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=258ee2a46fcaafd21e12 -->
+
 ### § 4 — Časová odměna, odhad výše a přiměřenost
 
 > **§ 4**
@@ -203,6 +251,56 @@ Uvede-li advokát ve smlouvě odhad časové odměny, váže ho kogentní povinn
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=1cfc723032811f127b31 generator=2026-07-17.4 source_sha256=5cda6048f8bcac23ccc8d11c504b8c42bd5fba9d692a621764d3494c17b83449 -->
+#### Revizní doplnění k § 4
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 15. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1996/177-1996 Vyhláška Ministerstva spravedlnosti o odměnách advokátů a náhradách advokátů za poskytování právních služeb (advokátní tarif).md`; identifikátor verze: `SB-1996-00177_2026-01-15`; SHA-256: `5cda6048f8bcac23ccc8d11c504b8c42bd5fba9d692a621764d3494c17b83449`.
+
+##### Znění ustanovení
+
+> (1) Je-li sjednána smluvní odměna podle počtu hodin nebo jiných časových jednotek (dále jen „časová odměna“), náleží dohodnutá sazba časové odměny za každou započatou časovou jednotku, není-li dohodnuto jinak. Na požádání klienta je advokát povinen při vyúčtování odměny advokáta předložit klientovi časovou specifikaci poskytnutých právních služeb.
+>
+> (2) Jestliže advokát ve smlouvě o časové odměně provedl odhad její celkové výše, je povinen předem písemně upozornit klienta na podstatné překročení původně odhadnuté výše odměny advokáta; jinak se nemůže domáhat zaplacení té části odměny advokáta, o kterou byl původní odhad její výše překročen.
+>
+> (3) Smluvní odměna musí být přiměřená a nesmí být ve zřejmém nepoměru k hodnotě a složitosti věci.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=1cfc723032811f127b31 -->
+
 ### § 5 — Poměrná část smluvní odměny
 
 > **§ 5**
@@ -285,3 +383,48 @@ Při neúplném poskytnutí služby náleží advokátovi jen poměrná část s
 ---
 
 *Křížové odkazy: `01-cast1-obecna-ustanoveni.md` (obecné zásady a formy advokátní smlouvy), `03-cast2-mimosmluvni-vyse-sazba-tarifni-hodnota.md` (mimosmluvní odměna jako subsidární pravidlo), `INDEX.md` (přehled struktury komentáře).*
+
+<!-- LEGAL-REVISION:BEGIN id=ef390d2a47d8d04783c3 generator=2026-07-17.4 source_sha256=5cda6048f8bcac23ccc8d11c504b8c42bd5fba9d692a621764d3494c17b83449 -->
+#### Revizní doplnění k § 5
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 15. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1996/177-1996 Vyhláška Ministerstva spravedlnosti o odměnách advokátů a náhradách advokátů za poskytování právních služeb (advokátní tarif).md`; identifikátor verze: `SB-1996-00177_2026-01-15`; SHA-256: `5cda6048f8bcac23ccc8d11c504b8c42bd5fba9d692a621764d3494c17b83449`.
+
+##### Znění ustanovení
+
+> Neposkytuje-li advokát právní služby ve sjednaném rozsahu, přísluší mu poměrná část smluvní odměny, není-li dohodnuto jinak.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=ef390d2a47d8d04783c3 -->

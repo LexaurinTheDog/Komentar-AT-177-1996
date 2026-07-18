@@ -158,6 +158,70 @@ Tarifní hodnota v trestním řízení se odvíjí od horní hranice trestní sa
 
 ---
 
+
+<!-- LEGAL-REVISION:BEGIN id=485688657191d6294fb0 generator=2026-07-17.4 source_sha256=5cda6048f8bcac23ccc8d11c504b8c42bd5fba9d692a621764d3494c17b83449 -->
+#### Revizní doplnění k § 10
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 15. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1996/177-1996 Vyhláška Ministerstva spravedlnosti o odměnách advokátů a náhradách advokátů za poskytování právních služeb (advokátní tarif).md`; identifikátor verze: `SB-1996-00177_2026-01-15`; SHA-256: `5cda6048f8bcac23ccc8d11c504b8c42bd5fba9d692a621764d3494c17b83449`.
+
+##### Znění ustanovení
+
+> (1) Při obhajobě v trestním řízení ve věcech, ve kterých soud prvního stupně rozhoduje v neveřejném zasedání, se považuje za tarifní hodnotu částka 1 000 Kč.
+>
+> (2) Při obhajobě v trestním řízení, nejde-li o věci podle odstavce 1, se považuje za tarifní hodnotu částka
+>
+> - a) 10 000 Kč, jde-li o trestný čin, na který zákon stanoví trest odnětí svobody, jehož horní hranice nepřevyšuje jeden rok,
+>
+> - b) 40 000 Kč, jde-li o trestný čin, na který zákon stanoví trest odnětí svobody, jehož horní hranice převyšuje jeden rok a nepřevyšuje pět let,
+>
+> - c) 75 000 Kč, jde-li o trestný čin, na který zákon stanoví trest odnětí svobody, jehož horní hranice převyšuje pět let a nepřevyšuje deset let,
+>
+> - d) 113 000 Kč, jde-li o trestný čin, na který zákon stanoví trest odnětí svobody převyšující deset let anebo za který lze uložit výjimečný trest.
+>
+> (3) K zákonnému snížení sazby u mladistvých se nepřihlíží.
+>
+> (4) Při výkonu funkce opatrovníka, který byl ustanoven obviněnému podle [[§ 34 odst. 2|§ 34 odst. 2]] [[trestního řádu|trestního řádu]] nebo obviněné právnické osobě podle [[§ 34 odst. 5|§ 34 odst. 5]] zákona [[o trestní odpovědnosti právnických osob a řízení proti nim|o trestní odpovědnosti právnických osob a řízení proti nim]], se za tarifní hodnotu považují částky podle odstavce 2.
+>
+> (5) Při zastupování poškozeného v trestním řízení se za tarifní hodnotu považují částky podle odstavce 2. U úkonu právní služby, který je potřebný k uplatnění nároku poškozeného na náhradu škody nebo nemajetkové újmy v penězích nebo na vydání bezdůvodného obohacení, se za tarifní hodnotu považuje výše přiznané peněžní částky, je-li vyšší než tarifní hodnota určená podle odstavce 2; tarifní hodnota určovaná z výše náhrady nemajetkové újmy v penězích však činí nejvýše částku 500 000 Kč.
+>
+> (6) Při výkonu funkce opatrovníka, který byl ustanoven poškozenému podle [[§ 45 odst. 2|§ 45 odst. 2]] [[trestního řádu|trestního řádu]] nebo [[§ 34 odst. 5|§ 34 odst. 5]] zákona [[o trestní odpovědnosti právnických osob a řízení proti nim|o trestní odpovědnosti právnických osob a řízení proti nim]], se za tarifní hodnotu považují částky podle odstavce 5.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 34, § 45
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=485688657191d6294fb0 -->
+
 ### § 10a — Zastupování dítěte mladšího 15 let
 
 > **§ 10a**
@@ -230,6 +294,52 @@ Zástupce dítěte mladšího 15 let v řízení podle hlavy III ZSVM se odměň
 **Typicky rozhodné důkazy / podklady:** usnesení o zahájení řízení dle hlavy III ZSVM, popis skutku (pro určení odpovídajícího trestného činu), znění příslušné skutkové podstaty a její horní hranice, rozhodnutí o ustanovení zástupce, protokoly o jednotlivých úkonech právní služby.
 
 ---
+
+
+<!-- LEGAL-REVISION:BEGIN id=eef648f079eb6d28100f generator=2026-07-17.4 source_sha256=5cda6048f8bcac23ccc8d11c504b8c42bd5fba9d692a621764d3494c17b83449 -->
+#### Revizní doplnění k § 10a
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 15. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1996/177-1996 Vyhláška Ministerstva spravedlnosti o odměnách advokátů a náhradách advokátů za poskytování právních služeb (advokátní tarif).md`; identifikátor verze: `SB-1996-00177_2026-01-15`; SHA-256: `5cda6048f8bcac23ccc8d11c504b8c42bd5fba9d692a621764d3494c17b83449`.
+
+##### Znění ustanovení
+
+> Při zastupování dítěte mladšího 15 let v řízení podle hlavy III zákona o soudnictví ve věcech mládeže se považují za tarifní hodnotu částky podle § 10 odst. 2. Přitom se vychází z výše trestních sazeb stanovených zákonem pro trestný čin, jehož znaky by naplnil čin jinak trestný dítěte mladšího 15 let, pokud by bylo trestně odpovědné.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Výslovné vnitřní odkazy v místním znění: § 10
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=eef648f079eb6d28100f -->
 
 ### § 10b — Tarifní hodnota ve správním řízení, v řízení o přestupku a při správě daní
 
@@ -375,3 +485,70 @@ V praxi může docházet k tomu, že správní orgán vede řízení, které je 
 - *Obecná pravidla pro tarifní hodnotu a výši sazby: [03-cast2-mimosmluvni-vyse-sazba-tarifni-hodnota.md](03-cast2-mimosmluvni-vyse-sazba-tarifni-hodnota.md)*
 - *Úkony právní služby, zvýšení a snížení odměny: [05-cast2-ukony-zvyseni-snizeni.md](05-cast2-ukony-zvyseni-snizeni.md)*
 - *Přehled celé struktury komentáře: [INDEX.md](INDEX.md)*
+
+<!-- LEGAL-REVISION:BEGIN id=40f886c753fb3062950a generator=2026-07-17.4 source_sha256=5cda6048f8bcac23ccc8d11c504b8c42bd5fba9d692a621764d3494c17b83449 -->
+#### Revizní doplnění k § 10b
+
+> Revize: 17. 7. 2026 | Znění předpisu k: verze místního zdroje účinná od 15. 1. 2026 (ověřeno pouze v místním souboru; online aktuálnost ⚠️ [NEOVĚŘENO]) | Stav: koncept
+>
+> Místní zdroj: `../Documents/Obsidian Vaults/Production 2026-05-12/Czech Law/e-Sbirka/1996/177-1996 Vyhláška Ministerstva spravedlnosti o odměnách advokátů a náhradách advokátů za poskytování právních služeb (advokátní tarif).md`; identifikátor verze: `SB-1996-00177_2026-01-15`; SHA-256: `5cda6048f8bcac23ccc8d11c504b8c42bd5fba9d692a621764d3494c17b83449`.
+
+##### Znění ustanovení
+
+> (1) Při zastupování ve správním řízení se považuje za tarifní hodnotu částka 18 000 Kč, není-li dále stanoveno jinak.
+>
+> (2) Při zastupování v řízení o přestupku se považuje za tarifní hodnotu částka
+>
+> - a) 10 000 Kč, jde-li o přestupek, za který zákon stanoví pokutu, jejíž horní hranice nepřevyšuje 1 000 000 Kč,
+>
+> - b) 40 000 Kč, jde-li o přestupek, za který zákon stanoví pokutu, jejíž horní hranice převyšuje 1 000 000 Kč a nepřevyšuje 10 000 000 Kč,
+>
+> - c) 75 000 Kč, jde-li o přestupek, za který zákon stanoví pokutu, jejíž horní hranice převyšuje 10 000 000 Kč.
+>
+> (3) Jde-li o přestupek, za který zákon stanoví pokutu, jejíž horní hranice je stanovena procentem či podílem z rozhodné částky nebo jejím násobkem, považuje se pro účely odstavce 2 za horní hranici takto určená hodnota. Jestliže je horní hranice vedle toho stanovena také pevnou částkou, použije se hodnota určená podle předchozí věty v případě, že je vyšší než horní hranice stanovená pevnou částkou.
+>
+> (4) Při zastupování při správě daní se považuje za tarifní hodnotu
+>
+> - a) výše peněžitého plnění nebo cena věci anebo práva, nejvýše však částka 500 000 Kč, nebo
+>
+> - b) částka 75 000 Kč, nelze-li hodnotu věci nebo práva vyjádřit v penězích nebo lze-li ji zjistit jen s nepoměrnými obtížemi.
+>
+> (5) Ve věcech žalob, kasačních stížností a dalších právních věcí projednávaných podle soudního řádu správního, jde-li o rozhodnutí vydané správcem daně, se považuje za tarifní hodnotu
+>
+> - a) výše peněžitého plnění nebo cena věci anebo práva, nejvýše však částka 500 000 Kč, nebo
+>
+> - b) částka 113 000 Kč, nelze-li hodnotu věci nebo práva vyjádřit v penězích nebo lze-li ji zjistit jen s nepoměrnými obtížemi.
+
+##### Přehled výkladu
+
+- [1] Provenience a meze automatického doplnění
+- [2] Nutná ruční právní revize
+- [3] Stav citací původního komentáře
+
+##### Souvisící ustanovení
+
+- Místní znění neobsahuje výslovný vnitřní odkaz.
+
+##### Souvisící předpisy
+
+- Místní znění neobsahuje výslovnou citaci jiného předpisu.
+
+##### Z důvodové zprávy
+
+⚠️ [NEOVĚŘENO] Místní soubor [DUVODOVA-ZPRAVA.md](DUVODOVA-ZPRAVA.md) existuje, ale konkrétní pasáž nebyla automaticky přiřazena k tomuto ustanovení.
+
+##### Literatura
+
+⚠️ [NEOVĚŘENO] Automatické doplnění literatury nebylo provedeno; v místním korpusu nebyl pro tuto jednotku ověřen bibliografický pramen.
+
+##### Výklad
+
+[1] Tento automatický blok dokládá pouze identitu místního pramene a mechanicky převzaté znění. Neobsahuje samostatný závěr o výkladu ustanovení.
+[2] Jazykový, systematický, historický a teleologický výklad, procesní dopady, důkazní břemeno, lhůty a sporné otázky musí být doplněny a dvakrát oponovány nad konkrétními místními prameny; do té doby je stav výslovně jen koncept.
+[3] Citace judikatury a literatury v původním komentáři nebyly tímto mechanickým doplněním jednotlivě ověřeny. Pro účely této revize jsou proto ⚠️ [NEOVĚŘENO], ledaže jejich ověření výslovně dokládá samostatný kurátorovaný blok nebo revizní zpráva.
+
+##### Judikatura
+
+⚠️ [NEOVĚŘENO] Judikatura nebyla automaticky doplněna; shoda klíčového slova není ověřením právní věty ani použitelnosti rozhodnutí.
+
+<!-- LEGAL-REVISION:END id=40f886c753fb3062950a -->
